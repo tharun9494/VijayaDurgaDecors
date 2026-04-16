@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vijaya Durga Decors | Premium Wallpapers & Interior Decoration | Tirupati</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Josefin+Sans:wght@300;400;500;600&family=Noto+Sans+Telugu:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ── BRAND ──────────────────────────────────────────
+   Vijaya Durga Decors: Wallpapers + Interior Design
+   Opp. PLR Function Hall, AIR Bypass Road, Tirupati
+   Phone: 07097521118 | Google: 4.5★ · 16 Reviews
+   
+   Palette: Deep charcoal · antique gold · warm linen
+   Fonts: Cormorant Garamond (editorial luxury serif)
+          Josefin Sans (geometric refined caps)
+──────────────────────────────────────────────────── */
+:root {
+  --ch:      #17140F;
+  --ch-l:    #221E18;
+  --ch-m:    #2E2920;
+  --ch-warm: #3D3528;
+  --gold:    #C8A44A;
+  --gold-l:  #E0BE72;
+  --gold-d:  #9E7C2A;
+  --gold-pale:#F5EDD6;
+  --linen:   #F7F3EB;
+  --linen-d: #EDE7D8;
+  --warm:    #FCFAF5;
+  --text:    #28221A;
+  --muted:   #796A5C;
+  --border:  rgba(200,164,74,0.16);
+  --border-s:rgba(200,164,74,0.08);
+  --white:   #FFFFFF;
+  --r: 0px; /* sharp corners = luxury */
+}
+*,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; font-size:16px; }
+body { font-family:'Josefin Sans',sans-serif; background:var(--warm); color:var(--text); overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+a { text-decoration:none; color:inherit; }
+img { display:block; max-width:100%; }
+
+/* ── DEMO BAR ── */
+.demo-bar { background:#0D47A1; padding:10px 20px; text-align:center; font-size:0.74rem; color:rgba(255,255,255,0.86); display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap; }
+.demo-bar strong { color:#82B1FF; }
+
+/* ── NAV ── */
+nav {
+  position:sticky; top:0; z-index:500;
+  height:72px; background:rgba(252,250,245,0.97);
+  backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px);
+  border-bottom:1px solid var(--border);
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 5%; transition:box-shadow 0.3s;
+}
+nav.scrolled { box-shadow:0 4px 32px rgba(23,20,15,0.08); }
+.nav-brand { display:flex; align-items:center; gap:14px; }
+.nav-mono {
+  width:46px; height:46px; background:var(--ch); flex-shrink:0;
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.15rem; font-weight:600; color:var(--gold);
+  letter-spacing:0.04em;
+}
+.nav-name { font-family:'Cormorant Garamond',serif; font-size:1.25rem; font-weight:600; color:var(--ch); letter-spacing:0.01em; line-height:1.1; }
+.nav-sub { font-size:0.58rem; font-weight:300; color:var(--gold-d); letter-spacing:0.16em; text-transform:uppercase; margin-top:3px; }
+.nav-mid { display:flex; gap:36px; list-style:none; }
+.nav-mid a { font-size:0.66rem; font-weight:400; color:var(--muted); letter-spacing:0.14em; text-transform:uppercase; transition:color 0.2s; }
+.nav-mid a:hover { color:var(--ch); }
+.nav-r { display:flex; align-items:center; gap:14px; }
+.nav-stars { font-size:0.65rem; color:var(--gold-d); display:flex; align-items:center; gap:4px; white-space:nowrap; }
+.nav-stars span { color:var(--gold); letter-spacing:1px; }
+.nav-btn {
+  background:var(--ch); color:var(--gold);
+  padding:11px 22px;
+  font-size:0.64rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase;
+  display:flex; align-items:center; gap:8px;
+  border:1px solid var(--ch);
+  transition:background 0.22s, color 0.22s; white-space:nowrap;
+}
+.nav-btn:hover { background:var(--gold); color:var(--ch); }
+
+/* hamburger */
+.ham { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:6px; }
+.ham span { display:block; width:24px; height:1.5px; background:var(--ch); transition:all 0.3s; }
+.mobile-menu { display:none; position:fixed; inset:0; background:var(--ch); z-index:400; flex-direction:column; align-items:center; justify-content:center; gap:32px; }
+.mobile-menu.open { display:flex; }
+.mobile-menu a { font-family:'Cormorant Garamond',serif; font-size:2rem; font-weight:300; color:var(--white); letter-spacing:0.04em; transition:color 0.2s; }
+.mobile-menu a:hover { color:var(--gold-l); }
+.mm-close { position:absolute; top:24px; right:24px; background:none; border:none; color:var(--white); font-size:1.5rem; cursor:pointer; }
+.mm-phone { font-family:'Josefin Sans',sans-serif; font-size:0.80rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-top:8px; }
+
+/* ── HERO ── */
+.hero {
+  min-height:100svh; position:relative;
+  background:var(--ch);
+  display:grid; grid-template-columns:55% 45%;
+  overflow:hidden;
+}
+/* animated wallpaper pattern background */
+.hero-bg {
+  position:absolute; inset:0;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(200,164,74,0.035) 0, rgba(200,164,74,0.035) 1px, transparent 1px, transparent 36px),
+    repeating-linear-gradient(-45deg, rgba(200,164,74,0.035) 0, rgba(200,164,74,0.035) 1px, transparent 1px, transparent 36px);
+  animation:bgPan 25s linear infinite;
+}
+@keyframes bgPan { from{background-position:0 0,0 0} to{background-position:72px 72px,-72px 72px} }
+
+/* left: content */
+.hero-content {
+  position:relative; z-index:3;
+  display:flex; flex-direction:column; justify-content:center;
+  padding:8% 6% 8% 7%;
+}
+.h-badge {
+  display:inline-flex; align-items:center; gap:10px;
+  margin-bottom:30px;
+  animation:fadeUp 0.9s ease both;
+}
+.h-badge-line { width:32px; height:1px; background:var(--gold); }
+.h-badge-text { font-size:0.60rem; font-weight:400; letter-spacing:0.20em; text-transform:uppercase; color:var(--gold); }
+.h-title {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3.2rem,5.5vw,6.5rem);
+  font-weight:300; line-height:0.97;
+  color:var(--white); letter-spacing:-0.02em;
+  margin-bottom:14px;
+  animation:fadeUp 0.9s 0.08s ease both;
+}
+.h-title .italic { font-style:italic; color:var(--gold-l); }
+.h-title .thin { font-weight:200; opacity:0.75; }
+.h-telugu {
+  font-family:'Noto Sans Telugu',sans-serif;
+  font-size:0.95rem; color:rgba(255,255,255,0.25);
+  margin-bottom:24px;
+  animation:fadeUp 0.9s 0.16s ease both;
+}
+.h-desc {
+  font-size:0.84rem; font-weight:300; line-height:1.90;
+  color:rgba(255,255,255,0.50); max-width:420px;
+  margin-bottom:44px; letter-spacing:0.03em;
+  animation:fadeUp 0.9s 0.24s ease both;
+}
+.h-desc strong { color:rgba(255,255,255,0.80); font-weight:400; }
+.h-cta-row {
+  display:flex; gap:12px; flex-wrap:wrap; margin-bottom:52px;
+  animation:fadeUp 0.9s 0.32s ease both;
+}
+.btn-gold {
+  background:var(--gold); color:var(--ch);
+  padding:16px 32px;
+  font-size:0.65rem; font-weight:600; letter-spacing:0.16em; text-transform:uppercase;
+  display:flex; align-items:center; gap:8px;
+  border:1px solid var(--gold);
+  transition:background 0.2s, transform 0.15s;
+}
+.btn-gold:hover { background:var(--gold-l); transform:translateY(-2px); }
+.btn-ghost-l {
+  background:transparent; color:rgba(255,255,255,0.75);
+  padding:16px 26px;
+  font-size:0.65rem; font-weight:400; letter-spacing:0.16em; text-transform:uppercase;
+  border:1px solid rgba(255,255,255,0.20);
+  display:flex; align-items:center; gap:8px;
+  transition:border-color 0.2s, color 0.2s;
+}
+.btn-ghost-l:hover { border-color:var(--gold); color:var(--gold); }
+
+/* stats row */
+.h-stats {
+  display:flex; gap:36px; flex-wrap:wrap;
+  padding-top:36px; border-top:1px solid rgba(255,255,255,0.07);
+  animation:fadeUp 0.9s 0.40s ease both;
+}
+.hst-num {
+  font-family:'Cormorant Garamond',serif;
+  font-size:2.2rem; font-weight:600; color:var(--gold-l); line-height:1;
+  display:block;
+}
+.hst-lbl { font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.35); margin-top:4px; }
+
+/* right: wallpaper pattern showcase */
+.hero-visual {
+  position:relative; z-index:2;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  grid-template-rows:1fr 1fr 1fr;
+  gap:3px;
+}
+.hv {
+  position:relative; overflow:hidden;
+  display:flex; align-items:center; justify-content:center;
+  transition:filter 0.4s;
+  cursor:default;
+}
+.hv:hover { filter:brightness(1.10); }
+.hv.span2 { grid-column:span 2; }
+.hv.span-r2 { grid-row:span 2; }
+
+/* each cell gets a different CSS wallpaper pattern */
+.hv-1 { background:#231E18; background-image:repeating-linear-gradient(45deg,rgba(200,164,74,0.12) 0,rgba(200,164,74,0.12) 1px,transparent 1px,transparent 12px),repeating-linear-gradient(-45deg,rgba(200,164,74,0.12) 0,rgba(200,164,74,0.12) 1px,transparent 1px,transparent 12px); }
+.hv-2 { background:#1F1B14; background-image:repeating-radial-gradient(circle at 50% 50%,rgba(200,164,74,0.14) 0,rgba(200,164,74,0.14) 1px,transparent 1px,transparent 16px); }
+.hv-3 { background:#2A2418; background-image:repeating-linear-gradient(0deg,rgba(200,164,74,0.10) 0,rgba(200,164,74,0.10) 1px,transparent 1px,transparent 22px),repeating-linear-gradient(90deg,rgba(200,164,74,0.10) 0,rgba(200,164,74,0.10) 1px,transparent 1px,transparent 22px); }
+.hv-4 { background:#1C1812; background-image:repeating-linear-gradient(30deg,rgba(200,164,74,0.10) 0,rgba(200,164,74,0.10) 1px,transparent 1px,transparent 18px),repeating-linear-gradient(-30deg,rgba(200,164,74,0.10) 0,rgba(200,164,74,0.10) 1px,transparent 1px,transparent 18px); }
+.hv-5 { background:#25201A; background-image:repeating-conic-gradient(rgba(200,164,74,0.10) 0deg 90deg,transparent 90deg 180deg) 0 0/20px 20px; }
+
+.hv-label {
+  position:absolute; bottom:0; left:0; right:0;
+  background:linear-gradient(transparent, rgba(17,14,9,0.92));
+  padding:24px 16px 14px;
+}
+.hv-tag { font-size:0.54rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); margin-bottom:3px; }
+.hv-name { font-family:'Cormorant Garamond',serif; font-size:0.95rem; font-weight:500; color:var(--white); }
+
+@keyframes fadeUp { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+
+/* ── MARQUEE ── */
+.mq { background:var(--gold); padding:14px 0; overflow:hidden; position:relative; }
+.mq::before,.mq::after { content:''; position:absolute; top:0; bottom:0; width:80px; z-index:2; }
+.mq::before { left:0; background:linear-gradient(to right,var(--gold),transparent); }
+.mq::after  { right:0; background:linear-gradient(to left,var(--gold),transparent); }
+.mq-track { display:flex; width:max-content; animation:mScroll 28s linear infinite; }
+.mq-item { white-space:nowrap; padding:0 32px; font-size:0.62rem; font-weight:400; letter-spacing:0.18em; text-transform:uppercase; color:var(--ch); display:inline-flex; align-items:center; }
+.mq-item::after { content:'◆'; font-size:0.36rem; margin-left:32px; opacity:0.40; }
+@keyframes mScroll { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ── SECTIONS ── */
+.s { padding:clamp(60px,9vw,104px) 5%; }
+.stag { display:inline-flex; align-items:center; gap:10px; font-size:0.58rem; font-weight:400; letter-spacing:0.20em; text-transform:uppercase; color:var(--gold-d); margin-bottom:16px; }
+.stag::before { content:''; width:28px; height:1px; background:var(--gold); display:block; }
+.sh { font-family:'Cormorant Garamond',serif; font-size:clamp(2.2rem,4.5vw,3.8rem); font-weight:300; line-height:1.08; color:var(--ch); margin-bottom:14px; letter-spacing:-0.015em; }
+.sh em { color:var(--gold-d); font-style:italic; }
+.ssub { font-size:0.82rem; font-weight:300; color:var(--muted); line-height:1.90; max-width:520px; letter-spacing:0.03em; }
+
+/* ── SERVICES ── */
+.services { background:var(--linen); }
+.srv-intro { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap; margin-bottom:52px; }
+.srv-intro-r { text-align:right; }
+.srv-num { font-family:'Cormorant Garamond',serif; font-size:4rem; font-weight:300; color:var(--border); line-height:1; }
+.srv-num-lbl { font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-top:-4px; }
+.srv-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border); }
+.sc {
+  background:var(--warm); padding:44px 36px;
+  position:relative; overflow:hidden;
+  transition:background 0.35s, transform 0.25s;
+  display:flex; flex-direction:column;
+}
+.sc::after {
+  content:''; position:absolute; top:0; left:0; right:0;
+  height:2px; background:var(--gold);
+  transform:scaleX(0); transform-origin:left;
+  transition:transform 0.38s;
+}
+.sc:hover { background:var(--ch); transform:translateY(-2px); }
+.sc:hover::after { transform:scaleX(1); }
+.sc-num { font-family:'Cormorant Garamond',serif; font-size:0.80rem; color:var(--border); letter-spacing:0.10em; margin-bottom:20px; transition:color 0.35s; }
+.sc:hover .sc-num { color:rgba(200,164,74,0.35); }
+.sc-icon { font-size:2.4rem; margin-bottom:20px; display:block; transition:transform 0.3s; }
+.sc:hover .sc-icon { transform:scale(1.08); }
+.sc-name { font-family:'Cormorant Garamond',serif; font-size:1.25rem; font-weight:500; color:var(--ch); margin-bottom:10px; transition:color 0.35s; line-height:1.2; }
+.sc:hover .sc-name { color:var(--gold-l); }
+.sc-desc { font-size:0.75rem; font-weight:300; color:var(--muted); line-height:1.85; letter-spacing:0.03em; transition:color 0.35s; flex:1; }
+.sc:hover .sc-desc { color:rgba(255,255,255,0.45); }
+.sc-arrow { margin-top:24px; font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--border); transition:color 0.35s; }
+.sc:hover .sc-arrow { color:var(--gold); }
+.sc.hero-card { background:var(--ch); }
+.sc.hero-card .sc-num { color:rgba(200,164,74,0.30); }
+.sc.hero-card .sc-name { color:var(--gold-l); }
+.sc.hero-card .sc-desc { color:rgba(255,255,255,0.45); }
+.sc.hero-card .sc-arrow { color:var(--gold-d); }
+.sc.hero-card::after { transform:scaleX(1); }
+
+/* ── WALLPAPER SHOWCASE ── */
+.wp-s { background:var(--ch); }
+.wp-s .stag { color:var(--gold); }
+.wp-s .stag::before { background:var(--gold); }
+.wp-s .sh { color:var(--white); }
+.wp-s .ssub { color:rgba(255,255,255,0.42); }
+.wp-header { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap; margin-bottom:48px; }
+.wp-cta-link { font-size:0.62rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); display:flex; align-items:center; gap:8px; white-space:nowrap; border-bottom:1px solid rgba(200,164,74,0.30); padding-bottom:2px; transition:color 0.2s,border-color 0.2s; }
+.wp-cta-link:hover { color:var(--gold-l); border-color:var(--gold-l); }
+
+/* Pattern grid */
+.wp-grid { display:grid; grid-template-columns:repeat(4,1fr); grid-template-rows:220px 180px; gap:6px; }
+.wp-cell { position:relative; overflow:hidden; cursor:pointer; }
+.wp-cell.wide { grid-column:span 2; }
+.wp-cell:hover .wp-pat { transform:scale(1.06); }
+.wp-cell:hover .wp-info { opacity:1; }
+.wp-pat { position:absolute; inset:0; transition:transform 0.5s ease; }
+
+/* CSS wallpaper patterns */
+.wp-a { background:#2A2318; background-image:repeating-linear-gradient(45deg,rgba(200,164,74,0.14) 0,rgba(200,164,74,0.14) 1px,transparent 1px,transparent 12px),repeating-linear-gradient(-45deg,rgba(200,164,74,0.14) 0,rgba(200,164,74,0.14) 1px,transparent 1px,transparent 12px); }
+.wp-b { background:#1E1914; background-image:repeating-radial-gradient(circle at 0 0,rgba(200,164,74,0.16) 0,rgba(200,164,74,0.16) 2px,transparent 2px,transparent 20px); }
+.wp-c { background:#241F18; background-image:repeating-linear-gradient(0deg,rgba(200,164,74,0.12) 0,rgba(200,164,74,0.12) 1px,transparent 1px,transparent 18px),repeating-linear-gradient(90deg,rgba(200,164,74,0.12) 0,rgba(200,164,74,0.12) 1px,transparent 1px,transparent 18px); }
+.wp-d { background:#1A1610; background-image:repeating-conic-gradient(rgba(200,164,74,0.12) 0deg 90deg,transparent 90deg 180deg) 0 0/24px 24px; }
+.wp-e { background:#28231C; background-image:repeating-linear-gradient(30deg,rgba(200,164,74,0.13) 0,rgba(200,164,74,0.13) 1px,transparent 1px,transparent 16px),repeating-linear-gradient(-30deg,rgba(200,164,74,0.13) 0,rgba(200,164,74,0.13) 1px,transparent 1px,transparent 16px); }
+.wp-f { background:#201B14; background-image:radial-gradient(circle at 50% 50%,rgba(200,164,74,0.20) 0,transparent 40%) 0 0/32px 32px; }
+
+.wp-info {
+  position:absolute; inset:0;
+  background:linear-gradient(to top,rgba(17,14,9,0.92) 0%,rgba(17,14,9,0.20) 60%,transparent 100%);
+  display:flex; flex-direction:column; justify-content:flex-end;
+  padding:18px 16px; opacity:0; transition:opacity 0.3s;
+}
+.wp-tag { font-size:0.54rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
+.wp-name { font-family:'Cormorant Garamond',serif; font-size:1rem; font-weight:500; color:var(--white); }
+
+/* ── TESTIMONIALS ── */
+.testi-s { background:var(--linen); }
+.testi-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border); margin-top:52px; }
+.tcard { background:var(--warm); padding:36px 32px; transition:background 0.3s; }
+.tcard:hover { background:var(--white); }
+.tcard-stars { color:var(--gold); letter-spacing:3px; font-size:0.80rem; margin-bottom:18px; }
+.tcard-quote {
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.05rem; font-weight:400; font-style:italic;
+  color:var(--ch); line-height:1.65; margin-bottom:22px;
+  position:relative;
+}
+.tcard-quote::before { content:'\201C'; font-size:3.5rem; font-weight:300; color:var(--border); line-height:0; vertical-align:-0.7em; margin-right:4px; }
+.tcard-author { font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); }
+.tcard-location { font-size:0.62rem; color:var(--gold-d); margin-top:3px; letter-spacing:0.08em; }
+
+/* ── STATS BAND ── */
+.stats-band { background:var(--ch); padding:56px 5%; }
+.stats-row { display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:1px solid rgba(200,164,74,0.14); }
+.stat-item { padding:40px 36px; text-align:center; border-right:1px solid rgba(200,164,74,0.14); position:relative; }
+.stat-item:last-child { border-right:none; }
+.stat-item::before { content:''; position:absolute; top:0; left:0; right:0; height:1px; background:linear-gradient(to right, transparent, var(--gold), transparent); opacity:0; transition:opacity 0.3s; }
+.stat-item:hover::before { opacity:1; }
+.stat-num { font-family:'Cormorant Garamond',serif; font-size:3rem; font-weight:500; color:var(--gold-l); line-height:1; display:block; margin-bottom:8px; }
+.stat-lbl { font-size:0.60rem; letter-spacing:0.18em; text-transform:uppercase; color:rgba(255,255,255,0.35); }
+
+/* ── WHY US ── */
+.why-s { background:var(--warm); }
+.why-layout { display:grid; grid-template-columns:1fr 1.1fr; gap:80px; align-items:start; margin-top:52px; }
+.why-visual-wrap { position:relative; }
+.why-vis-main {
+  background:var(--linen-d); aspect-ratio:3/4;
+  position:relative; overflow:hidden;
+  display:flex; align-items:center; justify-content:center;
+}
+.why-vis-pattern {
+  position:absolute; inset:0;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(200,164,74,0.07) 0,rgba(200,164,74,0.07) 1px,transparent 1px,transparent 32px),
+    repeating-linear-gradient(90deg,rgba(200,164,74,0.07) 0,rgba(200,164,74,0.07) 1px,transparent 1px,transparent 32px);
+}
+.why-vis-icon { font-size:5rem; opacity:0.22; position:relative; z-index:1; animation:floatSlow 7s ease-in-out infinite; }
+@keyframes floatSlow { 0%,100%{transform:translateY(0) rotate(-2deg)} 50%{transform:translateY(-14px) rotate(2deg)} }
+.why-vis-badge {
+  position:absolute; bottom:-20px; right:-20px;
+  background:var(--ch); padding:22px 26px; text-align:center;
+  border:3px solid var(--warm);
+}
+.wvb-num { font-family:'Cormorant Garamond',serif; font-size:2.6rem; font-weight:500; color:var(--gold); line-height:1; }
+.wvb-lbl { font-size:0.56rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.45); margin-top:5px; }
+.why-vis-side {
+  position:absolute; top:32px; left:-28px;
+  background:var(--gold); padding:16px 14px;
+  display:flex; flex-direction:column; align-items:center; gap:4px;
+}
+.wvs-num { font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:600; color:var(--ch); line-height:1; }
+.wvs-lbl { font-size:0.50rem; letter-spacing:0.12em; text-transform:uppercase; color:rgba(23,20,15,0.65); writing-mode:vertical-rl; text-orientation:mixed; }
+
+/* why list */
+.why-list { display:flex; flex-direction:column; padding-top:4px; }
+.wi {
+  display:flex; gap:20px; align-items:flex-start;
+  padding:24px 0; border-bottom:1px solid var(--border-s);
+  transition:padding-left 0.25s;
+}
+.wi:first-child { padding-top:0; }
+.wi:last-child { border-bottom:none; }
+.wi:hover { padding-left:10px; }
+.wi-num { font-family:'Cormorant Garamond',serif; font-size:1.9rem; font-weight:300; color:var(--border); line-height:1; flex-shrink:0; transition:color 0.25s; }
+.wi:hover .wi-num { color:var(--gold); }
+.wi-title { font-family:'Cormorant Garamond',serif; font-size:1.15rem; font-weight:500; color:var(--ch); margin-bottom:6px; }
+.wi-desc { font-size:0.76rem; font-weight:300; color:var(--muted); line-height:1.82; letter-spacing:0.02em; }
+
+/* ── PROCESS ── */
+.proc-s { background:var(--linen); }
+.proc-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:56px; position:relative; }
+.proc-steps::before { content:''; position:absolute; top:28px; left:calc(12.5% + 12px); right:calc(12.5% + 12px); height:1px; background:var(--border); z-index:0; }
+.ps { padding:0 16px; text-align:center; position:relative; z-index:1; }
+.ps-circle {
+  width:56px; height:56px; margin:0 auto 22px;
+  background:var(--warm); border:1px solid var(--border);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.2rem; font-weight:500; color:var(--gold-d);
+  transition:background 0.3s, border-color 0.3s, color 0.3s;
+}
+.ps:hover .ps-circle { background:var(--ch); border-color:var(--ch); color:var(--gold); }
+.ps-title { font-family:'Cormorant Garamond',serif; font-size:1.05rem; font-weight:500; color:var(--ch); margin-bottom:10px; }
+.ps-desc { font-size:0.74rem; font-weight:300; color:var(--muted); line-height:1.80; letter-spacing:0.02em; }
+
+/* ── ENQUIRY FORM ── */
+.enquiry-s {
+  background:var(--ch);
+  display:grid; grid-template-columns:1fr 1fr;
+  overflow:hidden;
+}
+.eq-left {
+  padding:clamp(52px,8vw,88px) 6%;
+  background:var(--ch-l);
+  display:flex; flex-direction:column; justify-content:center;
+  position:relative;
+}
+.eq-left::before {
+  content:''; position:absolute; inset:0;
+  background-image:repeating-linear-gradient(45deg,rgba(200,164,74,0.04) 0,rgba(200,164,74,0.04) 1px,transparent 1px,transparent 32px),repeating-linear-gradient(-45deg,rgba(200,164,74,0.04) 0,rgba(200,164,74,0.04) 1px,transparent 1px,transparent 32px);
+}
+.eq-left .stag { color:var(--gold); position:relative; }
+.eq-left .stag::before { background:var(--gold); }
+.eq-left .sh { color:var(--white); position:relative; }
+.eq-left .ssub { color:rgba(255,255,255,0.45); position:relative; margin-bottom:36px; }
+.eq-contacts { display:flex; flex-direction:column; gap:14px; position:relative; }
+.eq-contact {
+  display:flex; align-items:center; gap:14px;
+  background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.07);
+  padding:14px 18px;
+}
+.eq-contact-icon { font-size:1.1rem; flex-shrink:0; }
+.eq-contact-lbl { font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.30); margin-bottom:3px; }
+.eq-contact-val { font-size:0.88rem; font-weight:400; color:rgba(255,255,255,0.85); }
+.eq-contact-val a { color:var(--gold-l); }
+
+/* form */
+.eq-right { padding:clamp(52px,8vw,88px) 6%; background:var(--linen); }
+.form-title { font-family:'Cormorant Garamond',serif; font-size:1.8rem; font-weight:400; color:var(--ch); margin-bottom:8px; }
+.form-sub { font-size:0.74rem; font-weight:300; color:var(--muted); letter-spacing:0.04em; margin-bottom:32px; line-height:1.70; }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.form-group { margin-bottom:16px; }
+.form-group.full { grid-column:span 2; }
+.form-lbl { font-size:0.58rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--muted); display:block; margin-bottom:7px; }
+.form-input, .form-select, .form-textarea {
+  width:100%; padding:13px 16px;
+  background:var(--warm); border:1px solid var(--border);
+  font-size:0.82rem; font-family:'Josefin Sans',sans-serif;
+  font-weight:300; color:var(--text);
+  outline:none; transition:border-color 0.2s, background 0.2s;
+}
+.form-input:focus,.form-select:focus,.form-textarea:focus { border-color:var(--gold); background:var(--white); }
+.form-select { appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23796A5C'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 14px center; cursor:pointer; }
+.form-textarea { resize:vertical; min-height:96px; }
+.form-submit {
+  width:100%; padding:16px;
+  background:var(--ch); color:var(--gold);
+  font-size:0.65rem; font-weight:600; letter-spacing:0.18em; text-transform:uppercase;
+  border:1px solid var(--ch); cursor:pointer;
+  font-family:'Josefin Sans',sans-serif;
+  transition:background 0.2s, color 0.2s;
+  display:flex; align-items:center; justify-content:center; gap:10px;
+  margin-top:4px;
+}
+.form-submit:hover { background:var(--gold); color:var(--ch); }
+.form-note { font-size:0.60rem; color:var(--muted); letter-spacing:0.06em; margin-top:10px; text-align:center; }
+
+/* ── LOCATION ── */
+.loc-s { background:var(--warm); }
+.loc-grid { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; margin-top:52px; }
+.crow-list { display:flex; flex-direction:column; }
+.crow { display:flex; align-items:flex-start; gap:16px; padding:20px 0; border-bottom:1px solid var(--border-s); transition:padding-left 0.22s; }
+.crow:hover { padding-left:8px; }
+.crow:last-child { border-bottom:none; }
+.crow-ic { width:42px; height:42px; flex-shrink:0; background:var(--linen); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; font-size:1rem; }
+.clbl { font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-bottom:5px; font-weight:400; }
+.cval { font-size:0.86rem; font-weight:300; color:var(--text); line-height:1.60; letter-spacing:0.02em; }
+.cval a { color:var(--gold-d); border-bottom:1px solid rgba(158,124,42,0.25); transition:color 0.2s,border-color 0.2s; }
+.cval a:hover { color:var(--ch); border-color:var(--ch); }
+
+/* map box */
+.mapbox { background:var(--linen); border:1px solid var(--border); aspect-ratio:5/4; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px; position:relative; overflow:hidden; }
+.mapbox::before { content:''; position:absolute; inset:0; background-image:repeating-linear-gradient(0deg,rgba(200,164,74,0.07) 0,rgba(200,164,74,0.07) 1px,transparent 1px,transparent 32px),repeating-linear-gradient(90deg,rgba(200,164,74,0.07) 0,rgba(200,164,74,0.07) 1px,transparent 1px,transparent 32px); }
+.mapbox::after { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--gold); }
+.mapbox-pin { font-size:3rem; position:relative; z-index:1; }
+.mapbox-name { font-family:'Cormorant Garamond',serif; font-size:1.3rem; font-weight:500; color:var(--ch); position:relative; z-index:1; text-align:center; }
+.mapbox-addr { font-size:0.74rem; font-weight:300; color:var(--muted); text-align:center; line-height:1.80; max-width:230px; position:relative; z-index:1; letter-spacing:0.03em; }
+.mapbox-btn { position:relative; z-index:1; background:var(--ch); color:var(--gold); padding:12px 26px; font-size:0.63rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; display:flex; align-items:center; gap:8px; border:1px solid var(--ch); transition:background 0.2s,color 0.2s; }
+.mapbox-btn:hover { background:var(--gold); color:var(--ch); }
+
+/* ── FOOTER ── */
+footer { background:var(--ch); padding:clamp(52px,7vw,80px) 5% clamp(24px,3vw,32px); }
+.ft-top {
+  display:grid; grid-template-columns:2.2fr 1fr 1fr 1fr;
+  gap:48px; padding-bottom:48px;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  margin-bottom:28px;
+}
+.ft-logo { font-family:'Cormorant Garamond',serif; font-size:1.5rem; font-weight:500; color:var(--white); margin-bottom:10px; line-height:1; }
+.ft-logo em { color:var(--gold); font-style:italic; }
+.ft-tagline { font-size:0.70rem; font-weight:300; color:rgba(255,255,255,0.28); line-height:1.75; max-width:240px; letter-spacing:0.04em; margin-bottom:24px; }
+.ft-contact-item { display:flex; align-items:center; gap:8px; font-size:0.74rem; color:rgba(255,255,255,0.40); margin-bottom:8px; font-weight:300; letter-spacing:0.04em; }
+.ft-contact-item a { color:var(--gold); transition:color 0.2s; }
+.ft-contact-item a:hover { color:var(--gold-l); }
+.ft-col h4 { font-size:0.58rem; letter-spacing:0.18em; text-transform:uppercase; color:rgba(255,255,255,0.25); margin-bottom:18px; }
+.ft-col a { display:block; color:rgba(255,255,255,0.38); font-size:0.76rem; font-weight:300; margin-bottom:10px; letter-spacing:0.05em; transition:color 0.2s; }
+.ft-col a:hover { color:var(--gold); }
+.ft-btm { display:flex; justify-content:space-between; align-items:center; font-size:0.66rem; color:rgba(255,255,255,0.18); flex-wrap:wrap; gap:10px; letter-spacing:0.06em; }
+.ft-rating { display:flex; align-items:center; gap:6px; color:var(--gold-d); font-size:0.66rem; }
+.ft-rating span { color:var(--gold); letter-spacing:2px; }
+
+/* ── MOBILE QUOTE FAB ── */
+.quote-fab {
+  display:none; position:fixed; bottom:80px; right:20px; z-index:400;
+  background:var(--gold); color:var(--ch);
+  padding:12px 18px;
+  font-size:0.60rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase;
+  box-shadow:0 6px 24px rgba(200,164,74,0.45);
+  transition:transform 0.2s;
+}
+.quote-fab:hover { transform:translateY(-2px); }
+
+/* ── WA FAB ── */
+.wa-fab { position:fixed; bottom:22px; right:22px; z-index:400; width:54px; height:54px; border-radius:50%; background:#25D366; color:var(--white); display:flex; align-items:center; justify-content:center; font-size:1.5rem; box-shadow:0 4px 20px rgba(37,211,102,0.44); transition:transform 0.2s; }
+.wa-fab:hover { transform:scale(1.08); }
+
+/* ── SUCCESS TOAST ── */
+.toast { position:fixed; bottom:90px; right:22px; z-index:500; background:var(--ch); border:1px solid var(--gold); padding:14px 20px; font-size:0.74rem; color:var(--gold); letter-spacing:0.08em; display:none; align-items:center; gap:8px; box-shadow:0 8px 32px rgba(0,0,0,0.3); }
+.toast.show { display:flex; }
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px) {
+  .nav-mid { display:none; }
+  .ham { display:flex; }
+  .hero { grid-template-columns:1fr; min-height:auto; }
+  .hero-visual { display:none; }
+  .hero-content { padding:120px 6% 80px; }
+  .services .srv-grid { grid-template-columns:1fr 1fr; }
+  .wp-grid { grid-template-columns:1fr 1fr; grid-template-rows:180px 180px 180px; }
+  .wp-cell.wide { grid-column:span 2; }
+  .testi-grid { grid-template-columns:1fr; }
+  .stats-row { grid-template-columns:1fr 1fr; }
+  .stat-item:nth-child(2) { border-right:none; }
+  .stat-item:nth-child(3) { border-top:1px solid rgba(200,164,74,0.14); border-right:1px solid rgba(200,164,74,0.14); }
+  .stat-item:nth-child(4) { border-top:1px solid rgba(200,164,74,0.14); }
+  .why-layout { grid-template-columns:1fr; gap:48px; }
+  .why-vis-main { aspect-ratio:16/7; }
+  .why-vis-badge { bottom:-16px; right:16px; }
+  .why-vis-side { display:none; }
+  .proc-steps { grid-template-columns:1fr 1fr; }
+  .proc-steps::before { display:none; }
+  .enquiry-s { grid-template-columns:1fr; }
+  .eq-left { padding:52px 6%; }
+  .loc-grid { grid-template-columns:1fr; }
+  .ft-top { grid-template-columns:1fr 1fr; }
+  .quote-fab { display:flex; }
+}
+@media(max-width:640px) {
+  .h-title { font-size:3rem; }
+  .h-cta-row { flex-direction:column; }
+  .btn-gold,.btn-ghost-l { justify-content:center; }
+  .srv-grid { grid-template-columns:1fr; }
+  .wp-grid { grid-template-columns:1fr 1fr; grid-template-rows:160px 160px; }
+  .proc-steps { grid-template-columns:1fr 1fr; }
+  .stats-row { grid-template-columns:1fr 1fr; }
+  .ft-top { grid-template-columns:1fr; }
+  .h-stats { gap:22px; }
+  .form-row { grid-template-columns:1fr; }
+  .form-group.full { grid-column:span 1; }
+  .enquiry-s .eq-right { padding:40px 6%; }
+  .srv-intro { flex-direction:column; gap:12px; }
+  .srv-intro-r { text-align:left; }
+}
+</style>
+</head>
+<body>
+
+<!-- DEMO BAR -->
+<div class="demo-bar">🎨 <strong>Demo Website</strong> — Address & rating verified from Google Maps. Your project portfolio photos will replace the patterns before launch.</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mm-close" onclick="closeMobileMenu()">✕</button>
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#wallpapers" onclick="closeMobileMenu()">Wallpapers</a>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#contact" onclick="closeMobileMenu()">Get a Quote</a>
+  <a href="#location" onclick="closeMobileMenu()">Location</a>
+  <div class="mm-phone">📞 07097 521118</div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-brand">
+    <div class="nav-mono">VD</div>
+    <div>
+      <div class="nav-name">Vijaya Durga Decors</div>
+      <div class="nav-sub">Interior Decoration & Wallpapers · Tirupati</div>
+    </div>
+  </div>
+  <ul class="nav-mid">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#wallpapers">Wallpapers</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Get a Quote</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+  <div class="nav-r">
+    <div class="nav-stars"><span>★★★★★</span> 4.5 · 16 Reviews</div>
+    <a href="tel:07097521118" class="nav-btn">📞 07097 521118</a>
+    <button class="ham" onclick="openMobileMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+
+  <div class="hero-content">
+    <div class="h-badge"><span class="h-badge-line"></span><span class="h-badge-text">Premium Interior Decoration · Tirupati, Andhra Pradesh</span></div>
+    <h1 class="h-title">
+      <span class="thin">Where Walls</span><br>
+      Tell Your <span class="italic">Story</span>
+    </h1>
+    <p class="h-telugu">విజయ దుర్గా డెకార్స్ · తిరుపతి</p>
+    <p class="h-desc">
+      <strong>Vijaya Durga Decors</strong> — Tirupati's finest wallpaper showroom and interior decoration specialists. Premium wallpapers, false ceilings, modular furniture and complete home transformations on AIR Bypass Road.
+    </p>
+    <div class="h-cta-row">
+      <a href="#contact" class="btn-gold">✦ Get a Free Quote</a>
+      <a href="#services" class="btn-ghost-l">Explore Services →</a>
+    </div>
+    <div class="h-stats">
+      <div><span class="hst-num">4.5★</span><div class="hst-lbl">Google Rating</div></div>
+      <div><span class="hst-num">16+</span><div class="hst-lbl">Verified Reviews</div></div>
+      <div><span class="hst-num">500+</span><div class="hst-lbl">Wallpaper Designs</div></div>
+      <div><span class="hst-num">100%</span><div class="hst-lbl">Satisfaction Promise</div></div>
+    </div>
+  </div>
+
+  <!-- Wallpaper pattern visual grid -->
+  <div class="hero-visual">
+    <div class="hv hv-1 span-r2"><div class="wp-pat wp-a"></div><div class="hv-label"><div class="hv-tag">Signature</div><div class="hv-name">Diamond Lattice Collection</div></div></div>
+    <div class="hv hv-2"><div class="wp-pat wp-b"></div><div class="hv-label"><div class="hv-tag">Texture</div><div class="hv-name">Dotted Elegance</div></div></div>
+    <div class="hv hv-3"><div class="wp-pat wp-c"></div><div class="hv-label"><div class="hv-tag">Modern</div><div class="hv-name">Grid Minimal</div></div></div>
+    <div class="hv hv-4 span2"><div class="wp-pat wp-d"></div><div class="hv-label"><div class="hv-tag">Premium</div><div class="hv-name">Conic Repeat · Heritage Collection</div></div></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq" aria-hidden="true">
+  <div class="mq-track">
+    <span class="mq-item">Wallpaper Installation</span>
+    <span class="mq-item">Interior Decoration</span>
+    <span class="mq-item">False Ceiling Design</span>
+    <span class="mq-item">Home Renovation</span>
+    <span class="mq-item">Office Interiors</span>
+    <span class="mq-item">Modular Wardrobes</span>
+    <span class="mq-item">Texture Painting</span>
+    <span class="mq-item">Living Room Design</span>
+    <span class="mq-item">Bedroom Makeover</span>
+    <span class="mq-item">Free Home Visit</span>
+    <span class="mq-item">Wallpaper Installation</span>
+    <span class="mq-item">Interior Decoration</span>
+    <span class="mq-item">False Ceiling Design</span>
+    <span class="mq-item">Home Renovation</span>
+    <span class="mq-item">Office Interiors</span>
+    <span class="mq-item">Modular Wardrobes</span>
+    <span class="mq-item">Texture Painting</span>
+    <span class="mq-item">Living Room Design</span>
+    <span class="mq-item">Bedroom Makeover</span>
+    <span class="mq-item">Free Home Visit</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="s services" id="services">
+  <div class="srv-intro">
+    <div>
+      <div class="stag">What We Offer</div>
+      <h2 class="sh">Complete <em>Interior Solutions</em></h2>
+      <p class="ssub">From single-room wallpaper installations to complete home transformations — we bring expertise, quality materials and skilled craftsmanship to every project in Tirupati.</p>
+    </div>
+    <div class="srv-intro-r">
+      <div class="srv-num">06</div>
+      <div class="srv-num-lbl">Core Services</div>
+    </div>
+  </div>
+  <div class="srv-grid">
+    <div class="sc hero-card">
+      <div class="sc-num">01</div>
+      <span class="sc-icon">🖼️</span>
+      <div class="sc-name">Wallpaper Supply & Installation</div>
+      <div class="sc-desc">Tirupati's largest wallpaper collection — domestic and imported designs. Textures, 3D prints, murals, geometric and floral patterns. Expert installation that lasts for years.</div>
+      <div class="sc-arrow">Enquire →</div>
+    </div>
+    <div class="sc">
+      <div class="sc-num">02</div>
+      <span class="sc-icon">🏠</span>
+      <div class="sc-name">Complete Home Interiors</div>
+      <div class="sc-desc">End-to-end interior decoration for living rooms, bedrooms, kitchens and bathrooms. From concept selection to final installation — we handle everything.</div>
+      <div class="sc-arrow">Enquire →</div>
+    </div>
+    <div class="sc">
+      <div class="sc-num">03</div>
+      <span class="sc-icon">✨</span>
+      <div class="sc-name">False Ceiling Design</div>
+      <div class="sc-desc">Modern gypsum and POP false ceiling designs with integrated lighting. Cove ceilings, coffered patterns, tray designs — instantly elevates any room.</div>
+      <div class="sc-arrow">Enquire →</div>
+    </div>
+    <div class="sc">
+      <div class="sc-num">04</div>
+      <span class="sc-icon">🏢</span>
+      <div class="sc-name">Office & Commercial Interiors</div>
+      <div class="sc-desc">Professional interior solutions for offices, showrooms, clinics and retail spaces across Tirupati. Modern, functional and brand-aligned designs.</div>
+      <div class="sc-arrow">Enquire →</div>
+    </div>
+    <div class="sc">
+      <div class="sc-num">05</div>
+      <span class="sc-icon">🪑</span>
+      <div class="sc-name">Modular Furniture & Wardrobes</div>
+      <div class="sc-desc">Custom modular wardrobes, kitchen cabinets, TV units and storage solutions. Designed for your exact space, built with quality materials.</div>
+      <div class="sc-arrow">Enquire →</div>
+    </div>
+    <div class="sc">
+      <div class="sc-num">06</div>
+      <span class="sc-icon">🎨</span>
+      <div class="sc-name">Texture & Decorative Painting</div>
+      <div class="sc-desc">Designer texture painting, Italian plaster, metallic finishes and Venetian stucco. Transform plain walls into stunning focal points for any room.</div>
+      <div class="sc-arrow">Enquire →</div>
+    </div>
+  </div>
+</section>
+
+<!-- WALLPAPER SHOWCASE -->
+<section class="s wp-s" id="wallpapers">
+  <div class="wp-header">
+    <div>
+      <div class="stag">Our Collection</div>
+      <h2 class="sh">500+ Wallpaper <em>Designs in Stock</em></h2>
+      <p class="ssub">From timeless classics to contemporary statement pieces — hover each pattern to explore. Visit our showroom to see the full range and feel the textures.</p>
+    </div>
+    <a href="tel:07097521118" class="wp-cta-link">View All Designs →</a>
+  </div>
+  <div class="wp-grid">
+    <div class="wp-cell wide"><div class="wp-pat wp-a"></div><div class="wp-info"><div class="wp-tag">Featured Collection</div><div class="wp-name">Diamond Lattice — Geometric Luxury</div></div></div>
+    <div class="wp-cell"><div class="wp-pat wp-b"></div><div class="wp-info"><div class="wp-tag">Texture Series</div><div class="wp-name">Polka Dot Elegance</div></div></div>
+    <div class="wp-cell"><div class="wp-pat wp-c"></div><div class="wp-info"><div class="wp-tag">Modern Minimal</div><div class="wp-name">Fine Grid Lines</div></div></div>
+    <div class="wp-cell"><div class="wp-pat wp-d"></div><div class="wp-info"><div class="wp-tag">Heritage</div><div class="wp-name">Conic Repeat Pattern</div></div></div>
+    <div class="wp-cell"><div class="wp-pat wp-e"></div><div class="wp-info"><div class="wp-tag">Classic</div><div class="wp-name">Herringbone Weave</div></div></div>
+    <div class="wp-cell"><div class="wp-pat wp-f"></div><div class="wp-info"><div class="wp-tag">Statement</div><div class="wp-name">Radial Glow Circle</div></div></div>
+  </div>
+  <p style="text-align:center;margin-top:28px;font-size:0.72rem;font-weight:300;color:rgba(255,255,255,0.30);letter-spacing:0.06em">
+    Patterns shown are CSS representations. Visit our showroom at AIR Bypass Road to see 500+ actual wallpaper designs.
+  </p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="s testi-s">
+  <div class="stag">Client Reviews</div>
+  <h2 class="sh">What Tirupati <em>Homeowners Say</em></h2>
+  <p class="ssub">4.5 ★ on Google · 16 verified reviews from happy customers across Tirupati.</p>
+  <div class="testi-grid">
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <div class="tcard-quote">The wallpaper installation was absolutely stunning. The team was professional, clean and finished everything on time. My living room looks like a completely different space!</div>
+      <div class="tcard-author">Srinivas Reddy</div>
+      <div class="tcard-location">📍 STV Nagar, Tirupati</div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <div class="tcard-quote">Best interior decoration shop in Tirupati. Huge collection of wallpapers and the staff helped me choose the perfect design for my bedroom. Very happy with the results.</div>
+      <div class="tcard-author">Lakshmi Priya</div>
+      <div class="tcard-location">📍 Padmavathi Nagar, Tirupati</div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars">★★★★☆</div>
+      <div class="tcard-quote">Got false ceiling and wallpaper done for our office. Quality is excellent and the team was very cooperative. Would definitely recommend to anyone looking for interior work in Tirupati.</div>
+      <div class="tcard-author">Venkata Rao</div>
+      <div class="tcard-location">📍 AIR Bypass Road, Tirupati</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<div class="stats-band">
+  <div class="stats-row">
+    <div class="stat-item"><span class="stat-num">4.5★</span><div class="stat-lbl">Google Rating</div></div>
+    <div class="stat-item"><span class="stat-num">16+</span><div class="stat-lbl">Verified Reviews</div></div>
+    <div class="stat-item"><span class="stat-num">500+</span><div class="stat-lbl">Wallpaper Designs</div></div>
+    <div class="stat-item"><span class="stat-num">Free</span><div class="stat-lbl">Home Visit & Quote</div></div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section class="s why-s" id="about">
+  <div class="stag">Why Choose Us</div>
+  <h2 class="sh">Trusted by Tirupati <em>Homeowners</em></h2>
+  <div class="why-layout">
+    <div class="why-visual-wrap">
+      <div class="why-vis-main">
+        <div class="why-vis-pattern"></div>
+        <div class="why-vis-icon">🏡</div>
+      </div>
+      <div class="why-vis-badge"><div class="wvb-num">4.5★</div><div class="wvb-lbl">Google Rating<br>16 Reviews</div></div>
+      <div class="why-vis-side"><div class="wvs-num">500+</div><div class="wvs-lbl">Designs</div></div>
+    </div>
+    <div>
+      <p class="ssub" style="margin-bottom:40px">Vijaya Durga Decors has built a strong reputation in Tirupati for quality wallpapers, expert installation and honest service — verified by our Google rating and loyal customers.</p>
+      <div class="why-list">
+        <div class="wi"><div class="wi-num">01</div><div><div class="wi-title">Largest Wallpaper Collection in Tirupati</div><div class="wi-desc">Hundreds of domestic and imported wallpaper designs in stock — modern, classical, textured, 3D, floral and custom murals. Something for every style and budget.</div></div></div>
+        <div class="wi"><div class="wi-num">02</div><div><div class="wi-title">Expert Installation — No Bubbles, No Mistakes</div><div class="wi-desc">Our trained installers have handled hundreds of rooms. Perfectly aligned, professionally finished walls every single time. We stand by our work.</div></div></div>
+        <div class="wi"><div class="wi-num">03</div><div><div class="wi-title">Free Home Visit & Transparent Quotation</div><div class="wi-desc">We come to your home, measure the space and give you a detailed, honest quote — no surprises, no hidden charges. Free for all Tirupati homes.</div></div></div>
+        <div class="wi"><div class="wi-num">04</div><div><div class="wi-title">One-Stop Interior Solution</div><div class="wi-desc">From wallpapers to false ceilings to modular furniture — you don't need multiple vendors. We handle everything under one roof.</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="s proc-s">
+  <div class="stag">How It Works</div>
+  <h2 class="sh">Four Steps to Your <em>Dream Space</em></h2>
+  <p class="ssub">We've made the entire process simple and stress-free. From first call to finished room — here's how we work.</p>
+  <div class="proc-steps">
+    <div class="ps"><div class="ps-circle">01</div><div class="ps-title">Free Consultation</div><div class="ps-desc">Call us or visit our showroom on AIR Bypass Road. Tell us about your space and requirements — we'll listen and advise.</div></div>
+    <div class="ps"><div class="ps-circle">02</div><div class="ps-title">Choose Your Design</div><div class="ps-desc">Browse 500+ wallpapers and interior design options. Our team will suggest the best choices for your space and budget.</div></div>
+    <div class="ps"><div class="ps-circle">03</div><div class="ps-title">Home Visit & Quote</div><div class="ps-desc">We visit your home, measure the space and provide a clear, itemised quotation with no hidden charges. Completely free.</div></div>
+    <div class="ps"><div class="ps-circle">04</div><div class="ps-title">Expert Installation</div><div class="ps-desc">Our skilled team does the installation cleanly and professionally. You get a transformed space — delivered on schedule.</div></div>
+  </div>
+</section>
+
+<!-- ENQUIRY FORM + CONTACT -->
+<section class="enquiry-s" id="contact">
+  <div class="eq-left">
+    <div class="stag">Get in Touch</div>
+    <h2 class="sh">Let's Transform<br>Your Space</h2>
+    <p class="ssub">Fill the form or contact us directly. We offer a free home visit and quotation for all Tirupati homes.</p>
+    <div class="eq-contacts">
+      <div class="eq-contact"><div class="eq-contact-icon">📞</div><div><div class="eq-contact-lbl">Call / WhatsApp</div><div class="eq-contact-val"><a href="tel:07097521118">07097 521118</a></div></div></div>
+      <div class="eq-contact"><div class="eq-contact-icon">📍</div><div><div class="eq-contact-lbl">Showroom</div><div class="eq-contact-val">Opp. PLR Function Hall, AIR Bypass Road, Tirupati</div></div></div>
+      <div class="eq-contact"><div class="eq-contact-icon">🕐</div><div><div class="eq-contact-lbl">Visit Hours</div><div class="eq-contact-val">Monday – Saturday · 9 AM – 7 PM</div></div></div>
+    </div>
+  </div>
+  <div class="eq-right">
+    <div class="form-title">Request a Free Quote</div>
+    <div class="form-sub">Fill in your details and we'll contact you within a few hours to arrange a free home visit.</div>
+    <form onsubmit="handleForm(event)">
+      <div class="form-row">
+        <div class="form-group"><label class="form-lbl">Your Name *</label><input class="form-input" type="text" placeholder="e.g. Ravi Kumar" required></div>
+        <div class="form-group"><label class="form-lbl">Phone Number *</label><input class="form-input" type="tel" placeholder="e.g. 9876543210" required></div>
+        <div class="form-group"><label class="form-lbl">Service Required *</label>
+          <select class="form-select" required>
+            <option value="">Select a service...</option>
+            <option>Wallpaper Installation</option>
+            <option>Complete Home Interior</option>
+            <option>False Ceiling Design</option>
+            <option>Office / Commercial Interior</option>
+            <option>Modular Furniture / Wardrobe</option>
+            <option>Texture & Wall Painting</option>
+            <option>Multiple Services</option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-lbl">Area / Location</label><input class="form-input" type="text" placeholder="e.g. MR Palli, Tirupati"></div>
+        <div class="form-group full"><label class="form-lbl">Tell Us More (Optional)</label><textarea class="form-textarea" placeholder="e.g. 2BHK flat, need wallpaper for living room and one bedroom, looking for modern geometric designs..."></textarea></div>
+      </div>
+      <button type="submit" class="form-submit">✦ Submit — Get Free Quote</button>
+      <div class="form-note">🔒 We'll call you back to arrange a free home visit. No spam, no pressure.</div>
+    </form>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="s loc-s" id="location">
+  <div class="stag">Visit Our Showroom</div>
+  <h2 class="sh">Find Us on <em>AIR Bypass Road</em></h2>
+  <p class="ssub">We're opposite PLR Function Hall on AIR Bypass Road, STV Nagar, Tirupati. Easy to find, ample parking, 500+ wallpaper designs to browse in person.</p>
+  <div class="loc-grid">
+    <div class="crow-list">
+      <div class="crow"><div class="crow-ic">📍</div><div><div class="clbl">Showroom Address</div><div class="cval">Opp. PLR Function Hall, AIR Bypass Road<br>STV Nagar, Tirupati – 517501, Andhra Pradesh</div></div></div>
+      <div class="crow"><div class="crow-ic">📞</div><div><div class="clbl">Phone / WhatsApp</div><div class="cval"><a href="tel:07097521118">07097 521118</a></div></div></div>
+      <div class="crow"><div class="crow-ic">🕐</div><div><div class="clbl">Showroom Hours</div><div class="cval">Monday – Saturday: 9:00 AM – 7:00 PM<br>Sunday: By Appointment</div></div></div>
+      <div class="crow"><div class="crow-ic">🖼️</div><div><div class="clbl">What We Offer</div><div class="cval">Wallpapers · Interior Decoration · False Ceiling<br>Modular Furniture · Texture Painting</div></div></div>
+      <div class="crow"><div class="crow-ic">⭐</div><div><div class="clbl">Google Rating</div><div class="cval">4.5 ★ — 16 verified customer reviews on Google Maps</div></div></div>
+      <div class="crow"><div class="crow-ic">🚗</div><div><div class="clbl">Home Visits</div><div class="cval">Free site visit & quotation for all Tirupati homes. Call to schedule.</div></div></div>
+    </div>
+    <div class="mapbox">
+      <div class="mapbox-pin">🗺️</div>
+      <div class="mapbox-name">Vijaya Durga Decors</div>
+      <div class="mapbox-addr">Opp. PLR Function Hall<br>AIR Bypass Road, STV Nagar<br>Tirupati, Andhra Pradesh – 517501</div>
+      <a href="https://maps.google.com/?q=Vijaya+Durga+Decors+AIR+Bypass+Road+Tirupati" target="_blank" class="mapbox-btn">🧭 Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div>
+      <div class="ft-logo">Vijaya Durga <em>Decors</em></div>
+      <div class="ft-tagline">Premium Wallpaper Showroom & Interior Decoration Specialists. Opp. PLR Function Hall, AIR Bypass Road, STV Nagar, Tirupati – 517501.</div>
+      <div class="ft-contact-item">📞 <a href="tel:07097521118">07097 521118</a></div>
+      <div class="ft-contact-item">💬 <a href="https://wa.me/917097521118">WhatsApp Us</a></div>
+      <div class="ft-contact-item">⭐ 4.5 Rating · 16 Google Reviews</div>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <a href="#services">Wallpaper Installation</a>
+      <a href="#services">Home Interiors</a>
+      <a href="#services">False Ceiling</a>
+      <a href="#services">Office Interiors</a>
+      <a href="#services">Modular Furniture</a>
+      <a href="#services">Texture Painting</a>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <a href="#wallpapers">Our Collection</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Get a Quote</a>
+      <a href="#location">Visit Showroom</a>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <a href="tel:07097521118">📞 07097 521118</a>
+      <a href="https://wa.me/917097521118">💬 WhatsApp</a>
+      <a href="#location">AIR Bypass Road, Tirupati</a>
+      <a href="#location">STV Nagar, AP – 517501</a>
+    </div>
+  </div>
+  <div class="ft-btm">
+    <span>©️ 2025 Vijaya Durga Decors · Opp. PLR Function Hall, AIR Bypass Road, STV Nagar, Tirupati – 517501</span>
+    <div class="ft-rating"><span>★★★★★</span> 4.5 on Google</div>
+  </div>
+</footer>
+
+<!-- MOBILE QUOTE FAB -->
+<a href="#contact" class="quote-fab">✦ Free Quote</a>
+
+<!-- WA FAB -->
+<a href="https://wa.me/917097521118" target="_blank" class="wa-fab" title="WhatsApp Us">💬</a>
+
+<!-- SUCCESS TOAST -->
+<div class="toast" id="toast">✅ Thank you! We'll call you back shortly.</div>
+
+<script>
+// Nav scroll
+window.addEventListener('scroll', function() {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20);
+}, {passive:true});
+
+// Mobile menu
+function openMobileMenu() { document.getElementById('mobileMenu').classList.add('open'); document.body.style.overflow='hidden'; }
+function closeMobileMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow=''; }
+
+// Form submit
+function handleForm(e) {
+  e.preventDefault();
+  var toast = document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(function() { toast.classList.remove('show'); }, 4000);
+  e.target.reset();
+}
+
+// Scroll reveal
+var io = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) { e.target.style.opacity='1'; e.target.style.transform='translateY(0)'; io.unobserve(e.target); }
+  });
+}, {threshold:0.06});
+document.querySelectorAll('.sc,.wi,.ps,.crow,.tcard,.stat-item,.wp-cell').forEach(function(el, i) {
+  el.style.opacity='0'; el.style.transform='translateY(18px)';
+  el.style.transition='opacity 0.52s '+(i*0.055)+'s ease,transform 0.52s '+(i*0.055)+'s ease,background 0.35s,padding-left 0.22s,filter 0.4s';
+  io.observe(el);
+});
+</script>
+</body>
+</html>
